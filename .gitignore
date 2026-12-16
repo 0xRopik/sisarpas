@@ -1,0 +1,28 @@
+# Environments
+.env
+.env.local
+
+# Logs and databases
+*.log
+error_log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-workspace
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Artefak pengujian dan build lokal
+.qa/
+dist/
+.vercel/
+
+# Konfigurasi privat dan dump aplikasi PHP
+config/conn.php
+*.sql

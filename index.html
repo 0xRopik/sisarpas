@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard · SISARPAS</title>
+    <link rel="icon" href="assets/img/sisarpas.svg" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome-free/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/panel.css" />
+    <script defer src="assets/vendor/chart.js/Chart.min.js"></script>
+    <script defer src="assets/js/inventory.js"></script>
+    <script defer src="assets/js/panel.js"></script>
+    <script defer src="assets/js/pages.js"></script>
+  </head>
+  <body>
+    <aside id="sidebar">
+      <a class="brand" href="#dashboard"
+        ><img src="assets/img/sisarpas.svg" width="39" height="39" alt="" /><span
+          >SISARPAS<small>Manajemen Aset</small></span
+        ></a
+      >
+      <nav aria-label="Navigasi utama"></nav>
+      <div class="storage">
+        <i class="fas fa-database"></i
+        ><span>Penyimpanan lokal<small id="storage-status">Data di browser ini</small></span>
+      </div>
+    </aside>
+    <button id="shade" aria-label="Tutup navigasi" tabindex="-1"></button>
+    <div id="workspace">
+      <header>
+        <button class="icon" id="toggle" aria-controls="sidebar" aria-label="Buka atau tutup navigasi">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="crumb">
+          <a href="#dashboard">Beranda</a><i class="fas fa-chevron-right"></i><strong id="current"></strong>
+        </div>
+        <form id="global" role="search">
+          <i class="fas fa-search"></i
+          ><input
+            aria-label="Cari aset global"
+            placeholder="Cari aset..."
+            autocomplete="off"
+            maxlength="100"
+          /><kbd>/</kbd>
+        </form>
+        <button class="icon" id="alerts" aria-label="Notifikasi aset"><i class="far fa-bell"></i></button>
+        <button id="profile" aria-label="Menu akun" aria-expanded="false"></button>
+        <div id="account" class="panel" hidden>
+          <a href="#pengaturan"><i class="fas fa-user-cog"></i> Pengaturan akun</a
+          ><a href="#aktivitas"><i class="fas fa-history"></i> Riwayat Aktivitas</a>
+        </div>
+      </header>
+      <main tabindex="-1"><noscript>Aktifkan JavaScript untuk menjalankan SISARPAS.</noscript></main>
+    </div>
+    <dialog aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

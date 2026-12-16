@@ -1,0 +1,13 @@
+.qa
+dist
+*.php
+*.sql
+*.zip
+.env*
+.htaccess
+config
+views
+process
+screenshots
+docs
+tests
